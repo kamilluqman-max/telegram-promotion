@@ -8354,5 +8354,143 @@
                 "error": "No user has \"ghulam353\" as username"
             }
         ]
+    },
+    {
+        "campaign_id": "20261201_010647",
+        "started_at": "2026-12-01T01:06:47.716688",
+        "finished_at": "2026-12-01T01:29:20.534029",
+        "status": "completed_with_errors",
+        "daily_send_limit": 10,
+        "rolling_30_day_send_limit": 2,
+        "minimum_days_between_messages": 15,
+        "batch_size": 2,
+        "delay_between_messages": 30,
+        "delay_between_batches": 300,
+        "total_contacts": 49,
+        "opted_in_contacts": 29,
+        "eligible_contacts": 10,
+        "successful_sends": 4,
+        "failed_sends": 6,
+        "skipped_contacts": 0,
+        "contacts": [
+            {
+                "id": 6395366701,
+                "name": "Pk24 Jobs Adsense",
+                "username": "it4all_pk",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-09-12T15:06:23.331814",
+                "days_since_last_message": 79.42,
+                "processed_at": "2026-12-01T01:06:47.873498",
+                "error": "No user has \"it4all_pk\" as username"
+            },
+            {
+                "id": 6414439003,
+                "name": "Bisp Update",
+                "username": "bispupdates",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": null,
+                "days_since_last_message": null,
+                "processed_at": "2026-12-01T01:07:18.050292",
+                "error": "No user has \"bispupdates\" as username"
+            },
+            {
+                "id": 6638860300,
+                "name": "Qamar 608",
+                "username": "qam786i",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-28T18:17:30.369530",
+                "days_since_last_message": 33.29,
+                "processed_at": "2026-12-01T01:12:18.231033",
+                "error": "No user has \"qam786i\" as username"
+            },
+            {
+                "id": 7191083908,
+                "name": "AC Shahid",
+                "username": "shahid4031",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-14T16:56:59.629879",
+                "days_since_last_message": 47.34,
+                "processed_at": "2026-12-01T01:12:48.393088",
+                "error": "No user has \"shahid4031\" as username"
+            },
+            {
+                "id": 7256180985,
+                "name": "Reri Qaiser",
+                "username": "ghulam353",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-30T17:49:37.153371",
+                "days_since_last_message": 31.31,
+                "processed_at": "2026-12-01T01:17:48.554490",
+                "error": "No user has \"ghulam353\" as username"
+            },
+            {
+                "id": 7383458127,
+                "name": "Tayyab 92",
+                "username": "saadi_530",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:41:15.052957",
+                "days_since_last_message": 15.28,
+                "processed_at": "2026-12-01T01:18:18.741396",
+                "sent_at": "2026-12-01T01:18:19.181615",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            },
+            {
+                "id": 7398536218,
+                "name": "Ansar 608",
+                "username": "aqnasn",
+                "status": "failed",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:46:15.450157",
+                "days_since_last_message": 15.28,
+                "processed_at": "2026-12-01T01:23:19.222142",
+                "error": "No user has \"aqnasn\" as username"
+            },
+            {
+                "id": 7405380043,
+                "name": "Semrush",
+                "username": "arslan00035",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:46:45.788326",
+                "days_since_last_message": 15.28,
+                "processed_at": "2026-12-01T01:23:49.390334",
+                "sent_at": "2026-12-01T01:23:49.791707",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            },
+            {
+                "id": 7527068394,
+                "name": "Reri Munir",
+                "username": "qaisarfaisal",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:51:46.235330",
+                "days_since_last_message": 15.28,
+                "processed_at": "2026-12-01T01:28:49.805336",
+                "sent_at": "2026-12-01T01:28:50.143948",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            },
+            {
+                "id": 8111663222,
+                "name": "Naveed Masoom 85",
+                "username": "naveed0221",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:52:16.597423",
+                "days_since_last_message": 15.28,
+                "processed_at": "2026-12-01T01:29:20.182395",
+                "sent_at": "2026-12-01T01:29:20.523219",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            }
+        ]
     }
 ]
