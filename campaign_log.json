@@ -8492,5 +8492,117 @@
                 "rolling_30_day_remaining": 0
             }
         ]
+    },
+    {
+        "campaign_id": "20261202_100929",
+        "started_at": "2026-12-02T10:09:29.164700",
+        "finished_at": "2026-12-02T10:26:30.962705",
+        "status": "completed_with_errors",
+        "daily_send_limit": 10,
+        "rolling_30_day_send_limit": 2,
+        "minimum_days_between_messages": 15,
+        "batch_size": 2,
+        "delay_between_messages": 30,
+        "delay_between_batches": 300,
+        "total_contacts": 49,
+        "opted_in_contacts": 29,
+        "eligible_contacts": 8,
+        "successful_sends": 2,
+        "failed_sends": 6,
+        "skipped_contacts": 0,
+        "contacts": [
+            {
+                "id": 6395366701,
+                "name": "Pk24 Jobs Adsense",
+                "username": "it4all_pk",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-09-12T15:06:23.331814",
+                "days_since_last_message": 80.79,
+                "processed_at": "2026-12-02T10:09:29.303769",
+                "error": "No user has \"it4all_pk\" as username"
+            },
+            {
+                "id": 6414439003,
+                "name": "Bisp Update",
+                "username": "bispupdates",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": null,
+                "days_since_last_message": null,
+                "processed_at": "2026-12-02T10:09:59.440466",
+                "error": "No user has \"bispupdates\" as username"
+            },
+            {
+                "id": 6638860300,
+                "name": "Qamar 608",
+                "username": "qam786i",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-28T18:17:30.369530",
+                "days_since_last_message": 34.66,
+                "processed_at": "2026-12-02T10:14:59.584418",
+                "error": "No user has \"qam786i\" as username"
+            },
+            {
+                "id": 7191083908,
+                "name": "AC Shahid",
+                "username": "shahid4031",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-14T16:56:59.629879",
+                "days_since_last_message": 48.72,
+                "processed_at": "2026-12-02T10:15:29.728766",
+                "error": "No user has \"shahid4031\" as username"
+            },
+            {
+                "id": 7256180985,
+                "name": "Reri Qaiser",
+                "username": "ghulam353",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-30T17:49:37.153371",
+                "days_since_last_message": 32.69,
+                "processed_at": "2026-12-02T10:20:29.849604",
+                "error": "No user has \"ghulam353\" as username"
+            },
+            {
+                "id": 7398536218,
+                "name": "Ansar 608",
+                "username": "aqnasn",
+                "status": "failed",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:46:15.450157",
+                "days_since_last_message": 16.65,
+                "processed_at": "2026-12-02T10:21:00.016007",
+                "error": "No user has \"aqnasn\" as username"
+            },
+            {
+                "id": 8342550025,
+                "name": "Faizan Adsense",
+                "username": "calls_not_allowed",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-16T21:50:55.947243",
+                "days_since_last_message": 15.52,
+                "processed_at": "2026-12-02T10:26:00.192794",
+                "sent_at": "2026-12-02T10:26:00.602443",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            },
+            {
+                "id": 8408427703,
+                "name": "Trade",
+                "username": "digitaleducationalzone",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-16T21:55:56.222990",
+                "days_since_last_message": 15.52,
+                "processed_at": "2026-12-02T10:26:30.612765",
+                "sent_at": "2026-12-02T10:26:30.954068",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            }
+        ]
     }
 ]
