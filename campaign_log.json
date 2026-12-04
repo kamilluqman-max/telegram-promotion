@@ -8690,5 +8690,104 @@
                 "error": "No user has \"aqnasn\" as username"
             }
         ]
+    },
+    {
+        "campaign_id": "20261204_202016",
+        "started_at": "2026-12-04T20:20:16.945469",
+        "finished_at": "2026-12-04T20:36:48.201134",
+        "status": "completed_with_errors",
+        "daily_send_limit": 10,
+        "rolling_30_day_send_limit": 2,
+        "minimum_days_between_messages": 15,
+        "batch_size": 2,
+        "delay_between_messages": 30,
+        "delay_between_batches": 300,
+        "total_contacts": 49,
+        "opted_in_contacts": 29,
+        "eligible_contacts": 7,
+        "successful_sends": 1,
+        "failed_sends": 6,
+        "skipped_contacts": 0,
+        "contacts": [
+            {
+                "id": 6395366701,
+                "name": "Pk24 Jobs Adsense",
+                "username": "it4all_pk",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-09-12T15:06:23.331814",
+                "days_since_last_message": 83.22,
+                "processed_at": "2026-12-04T20:20:17.057128",
+                "error": "No user has \"it4all_pk\" as username"
+            },
+            {
+                "id": 6414439003,
+                "name": "Bisp Update",
+                "username": "bispupdates",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": null,
+                "days_since_last_message": null,
+                "processed_at": "2026-12-04T20:20:47.190213",
+                "error": "No user has \"bispupdates\" as username"
+            },
+            {
+                "id": 6638860300,
+                "name": "Qamar 608",
+                "username": "qam786i",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-28T18:17:30.369530",
+                "days_since_last_message": 37.09,
+                "processed_at": "2026-12-04T20:25:47.355129",
+                "error": "No user has \"qam786i\" as username"
+            },
+            {
+                "id": 7191083908,
+                "name": "AC Shahid",
+                "username": "shahid4031",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-14T16:56:59.629879",
+                "days_since_last_message": 51.15,
+                "processed_at": "2026-12-04T20:26:17.468985",
+                "error": "No user has \"shahid4031\" as username"
+            },
+            {
+                "id": 7256180985,
+                "name": "Reri Qaiser",
+                "username": "ghulam353",
+                "status": "failed",
+                "rolling_30_day_count_before": 0,
+                "last_sent_at_before": "2026-10-30T17:49:37.153371",
+                "days_since_last_message": 35.11,
+                "processed_at": "2026-12-04T20:31:17.582488",
+                "error": "No user has \"ghulam353\" as username"
+            },
+            {
+                "id": 7398536218,
+                "name": "Ansar 608",
+                "username": "aqnasn",
+                "status": "failed",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-15T18:46:15.450157",
+                "days_since_last_message": 19.07,
+                "processed_at": "2026-12-04T20:31:47.715337",
+                "error": "No user has \"aqnasn\" as username"
+            },
+            {
+                "id": 9203490758,
+                "name": "Samsung A71",
+                "username": "mobeen_shabir",
+                "status": "success",
+                "rolling_30_day_count_before": 1,
+                "last_sent_at_before": "2026-11-18T20:11:06.866340",
+                "days_since_last_message": 16.02,
+                "processed_at": "2026-12-04T20:36:47.858089",
+                "sent_at": "2026-12-04T20:36:48.189688",
+                "rolling_30_day_count_after": 2,
+                "rolling_30_day_remaining": 0
+            }
+        ]
     }
 ]
