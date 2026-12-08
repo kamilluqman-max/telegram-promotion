@@ -541,5 +541,21 @@
         "excluded_no_username": 70,
         "total_contacts_after_sync": 49,
         "new_contacts": []
+    },
+    {
+        "sync_id": "20261208_004502",
+        "started_at": "2026-12-08T00:45:02.572888",
+        "finished_at": "2026-12-08T00:45:02.936757",
+        "status": "completed",
+        "telegram_contacts_found": 108,
+        "existing_contacts_before_sync": 49,
+        "new_contacts_found": 0,
+        "new_contacts_added": 0,
+        "duplicates_ignored": 40,
+        "excluded_bots": 0,
+        "excluded_deleted": 0,
+        "excluded_no_username": 68,
+        "total_contacts_after_sync": 49,
+        "new_contacts": []
     }
 ]
